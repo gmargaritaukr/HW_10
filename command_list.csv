@@ -1,0 +1,332 @@
+    1  brew install --cask dbeaver-community
+    2  brew install --cask dbeaver-community
+    3  brew install --cask dbeaver-community
+    4  % ls
+    5  % ~/MyCommandLineProg% ~/MyCommandLineProg
+    6  open -a MyProg.app
+    7  % open -a MyProg.app
+    8  brew install --cask dbeaver-community
+    9  man ls
+   10  ls
+   11  cls
+   12  clear
+   13  ls
+   14  clear
+   15  cd Desktop
+   16  clear
+   17  cd Desktop
+   18  cd ..
+   19  ls
+   20  clear
+   21  cdDesktop
+   22  cd ..
+   23  clear
+   24  cd ..
+   25  clear
+   26  ls
+   27  cd library
+   28  ls
+   29  cd ..
+   30  clear
+   31  ls
+   32  cd Application
+   33  ls
+   34  cd ..
+   35  cd~
+   36  clear
+   37  ls
+   38  ls
+   39  cd Desktop
+   40  ls
+   41  cd ..
+   42  clear
+   43  cd Desktop 
+   44  pwd
+   45  cd Data
+   46  pwd
+   47  cd ..
+   48  cd ..
+   49  cd ..
+   50  cd ..
+   51  clear
+   52  cd Desktop
+   53  mkdir Lesson
+   54  ls
+   55  cd ..
+   56  cd..
+   57  cd ..
+   58  clear
+   59  pwd
+   60  ls
+   61  cd Desktop
+   62  ls
+   63  cd ..
+   64  ls
+   65  cd Desktop
+   66  cd Data
+   67  clear
+   68  cd ..
+   69  cd Desktop
+   70  pwd
+   71  cd Data
+   72  cd ..
+   73  cd Desktop
+   74  mkdir Lesson GoIT
+   75  ls
+   76  clear
+   77  touch empty.txt
+   78  ls
+   79  clear
+   80  vim empty.txt
+   81  cd Desktop
+   82  vim empty.txt
+   83  cd Desktop
+   84  vim empty.txt
+   85  vim :inoremap jj <Esc>
+   86  vim:inoremap jj <Esc>
+   87  Desktop
+   88  cd Desctop
+   89  cd Desktop
+   90  vim empty.txt
+   91  cd Desktop
+   92  vim empry.txt
+   93  cd Desktop
+   94  vim empty.txt
+   95  cd Desktop
+   96  vim empty.txt
+   97  vim empty.txt
+   98  nano empty.txt
+   99  clear
+  100  cat empty.txt
+  101  cp empty.txt
+  102  pwd
+  103  cd Desktop
+  104  pwd
+  105  cp /Users/a1111/Desktop/empty.txt //Users/a1111/Downloads
+  106  mv /Users/a1111/Desktop/empty.txt //Users/a1111/Downloads\n
+  107  touch 2empty.txt
+  108  pwd
+  109  cp /Users/a1111/Desktop/empty.txt /Users/a1111/Downloads
+  110  mv /Users/a1111/Desktop/2empty.txt /Users/a1111/Downloads
+  111  cd ..
+  112  cd Downloads
+  113  rm 2empty.txt
+  114  cd ..
+  115  clear
+  116  ping google.com
+  117  date
+  118  System_profiler
+  119  df -h
+  120  ifconfig
+  121  whoami
+  122  clear
+  123  git--version
+  124  git --version
+  125  cd Git
+  126  cd Desktop
+  127  cd Git
+  128  cd ..
+  129  cd ..
+  130  git __version
+  131  git __help
+  132  git --help
+  133  clear
+  134  cd Desktop
+  135  cd Git
+  136  c && rm ~/.bash_history
+  137  cd Desktop
+  138  cd Git
+  139  git config --global user.name "Marharyta Hryshchenko"
+  140  git config --global user.email g.margarita.ukr@gmail.com
+  141  cd Desktop
+  142  cd Git
+  143  c && rm ~/.bash_history
+  144  -c && rm ~/.bash_history
+  145  clear
+  146  git config --global user.name "Marharyta Hryshchenko"
+  147  git confic --global user.email g.margarita.ukr@gmail
+  148  clear
+  149  git config --glabal user.name "Marharyta Hryshchenko"
+  150  cd Desktop
+  151  cd Git
+  152  clear
+  153  git config --global user.name "Marharyta Hryshchenko"
+  154  git config --global user.email g.margarita.ukr@gmail
+  155  git clone https://github.com/gmargaritaukr/HW_10.git
+  156  cd HW_10
+  157  touch text_ignore.txt
+  158  cd .gitingnore
+  159  git add <text_ignore.txt>
+  160  git status
+  161  git add text_ignore.txt
+  162  git status
+  163  cd Desktop
+  164  cd Git
+  165  history -c && rm ~/.bash_history
+  166  git config --global user.name "Marharyta Hryshchenko"
+  167  git config --global user.email g.margarita.ukr@gmail.com
+  168  git clonehttps://github.com/gmargaritaukr/HW_10.git
+  169  cd Desktop
+  170  cd Git
+  171  history -c && rm ~/.bash_history
+  172  git config --global user.name "Marharyta Hryshchenko"
+  173  git config --global user.email g.margarita.ukr@gmail.com
+  174  git clone https://github.com/gmargaritaukr/HW_10.git
+  175  cd HW_10
+  176  touch text_ignore.txt
+  177  vim .gitignore
+  178  cd Desktop
+  179  cd Git
+  180  history -c && rm ~/.bash_history
+  181  git config --global user.name "Marharyta Hryshchenko"
+  182  git config --global user.email g.margarita.ukr@gmail.com
+  183  git clone https://github.com/gmargaritaukr/HW_10.git
+  184  cd HW_10
+  185  touch text_ignore.txt
+  186  nano .gitignore
+  187  nano .gitignore
+  188  git status
+  189  git add
+  190  commit
+  191  git add text_ignore.txt
+  192  git status
+  193  git commit -m "New File created"
+  194  cd Desktop
+  195  cd Git
+  196  history -c && rm ~/.bash_history
+  197  git config --global user.name "Marharyta Hryshchenko"
+  198  git config --global user.email g.margarita.ukr@gmail.com
+  199  git clone https://github.com/gmargaritaukr/HW_10.git
+  200  touch text_ignore.txt
+  201  vim ..gitignore
+  202  cd Desktop
+  203  cd Git
+  204  history -c && rm ~/.bash_history
+  205  git config --global user.name "Marharyta Hryshchenko"
+  206  git config --global user.email g.margarita.ukr@gmail.com
+  207  git clone https://github.com/gmargaritaukr/HW_10.git
+  208  cd HW_10
+  209  touch text_ignore.txt
+  210  nano .gitignore
+  211  git status
+  212  git add text_ignore.txt
+  213  git add text_ignore.txt
+  214  git status
+  215  git commit -m "New File created"
+  216  git commit -m "New File created"
+  217  status
+  218  cd Desktop
+  219  cd Git
+  220  history -c && rm ~/.bash_history
+  221  git config --global user.name "Marharyta Hryshchenko"\n
+  222  git config --global user.email g.margarita.ukr@gmail.com
+  223  git clone https://github.com/gmargaritaukr/HW_10.git
+  224  touch text_ignore.txt
+  225  nano .gitignore
+  226  git status
+  227  cd HW_10
+  228  git status
+  229  git status add text_ignore.txt
+  230  git status
+  231  cd Desktop
+  232  cd Git
+  233  history -c && rm ~/.bash_history
+  234  git config --global user.name "Marharyta Hryshchenko"
+  235  git config --global user.email g.margarita.ukr@gmail.com
+  236  git clone https://github.com/gmargaritaukr/HW_10.git
+  237  cd HW_10
+  238  touch text_ignore.txt
+  239  nano .gitignore
+  240  git status
+  241  git add text_ignore.txt
+  242  git status
+  243  git add <text_ignore.txt>
+  244  git add [text_ignore.txt]
+  245  git add text_ignore.txt
+  246  -f
+  247  git status
+  248  git add .gitignore
+  249  cd Desktop
+  250  cd Git
+  251  history -c && rm ~/.bash_history
+  252  git config --global user.name "Marharyta Hryshchenko"
+  253  git config --global user.email g.margarita.ukr@gmail.com
+  254  git clone https://github.com/gmargaritaukr/HW_10.git
+  255  cd HW_10
+  256  touch text_ignore.txt
+  257  nano .gitignore
+  258  git status
+  259  git add <text_ignore.txt>
+  260  git add text_ignore.txt
+  261  git status
+  262  git commit -m "New File created"
+  263  touch main_test.txt
+  264  git add main_test.txt
+  265  git commit -m "New File 2"
+  266  git checkout -b develop
+  267  git branch
+  268  touch develop_test.txt
+  269  git add develop_test.txt
+  270  git commit -m
+  271  git commit -m "New file"
+  272  nano develop_test.txt file
+  273  nano develop_test.txt file
+  274  git status
+  275  git add develop_test.txt
+  276  commit -m "just a small change added"
+  277  git checkout main
+  278  git merge develop
+  279  git log
+  280  cd Desktop
+  281  cd Git
+  282  history -c && rm ~/.bash_history
+  283  git config --global user.name "Marharyta Hryshchenko"
+  284  git config --global user.email g.margarita.ukr@gmail.com
+  285  git clone https://github.com/gmargaritaukr/HW_10.git
+  286  cd HW_10
+  287  touch text_ignore.txt
+  288  nano .gitignore
+  289  git status
+  290  git add text_ignore.txt
+  291  git status
+  292  git commit -m  "New File created"
+  293  git status
+  294  cd Desktop
+  295  cd Git
+  296  git config --global user.name "Marharyta Hryshchenko"
+  297  git config --global user.email g.margarita.ukr@gmail.com
+  298  history -c && rm ~/.bash_history
+  299  cd Desktop
+  300  cd Git
+  301  history -c && rm ~/.bash_history
+  302  git config --global user.name "Marharyta Hryshchenko"
+  303  git config --global user.email g.margarita.ukr@gmail.com
+  304  git clone https://github.com/gmargaritaukr/HW_10.git
+  305  cd HW_10
+  306  touch text_ignore.txt
+  307  nano .gitignore
+  308  git status
+  309  git add text_ignore.txt
+  310  git status
+  311  git commit -m "New File"
+  312  git add .gitignore
+  313  git status
+  314  git commit -"Changed .gitignore"
+  315  git status
+  316  touch main_test.txt
+  317  git status
+  318  git add main_test.txt
+  319  git commit -m "New File 2"
+  320  git checkout -b develop
+  321  touch develop_test.txt
+  322  git add
+  323  git commit -m "New File 3"
+  324  git add develop_test.txt
+  325  git commit -m "New File 3"
+  326  nano develop_test.txt
+  327  git status
+  328  git add develop_test.txt
+  329  git commit -m "New File 3 changed"
+  330  git checkout main
+  331  git merge develop
+  332  git log
